@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Open Sans', sans-serif;
+}
+
+
+body{
+background:#f4f4f4;
+}
+
+
+/* Navbar */
+nav{
+background:yellow;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:relative;
+}
+
+
+.logo{
+color:maroon;
+font-size:22px;
+font-weight:600;
+}
+
+
+/* Menu */
+ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+
+ul li a{
+text-decoration:none;
+color:#cc034d;
+font-size:15px;
+}
+
+
+ul li a:hover{
+color:#FF3B30;
+}
+
+
+/* Hamburger */
+.menu-btn{
+display:none;
+font-size:26px;
+color:#fff;
+cursor:pointer;
+}
+
+
+#menu-toggle{
+display:none;
+}
+
+
+/* Mobile */
+@media(max-width:768px){
+.menu-btn{
+display:block;
+}
+
+
+ul{
+position:absolute;
+top:60px;
+left:0;
+width:100%;
+background:#111;
+flex-direction:column;
+align-items:center;
+max-height:0;
+overflow:hidden;
+transition:0.3s;
+}
+
+
+#menu-toggle:checked + ul{
+max-height:300px;
+padding:20px 0;
+}
+}
+
+
+/* Demo */
+.content{
+padding:80px;
+text-align:center;
+}
+</style>
+</head>
+<body>
+
+     <h2>Task 1 - Responsive Navbar</h2><br>
+
+<nav>
+<div class="logo">Responsive Navbar</div>
+
+
+<label for="menu-toggle" class="menu-btn">☰</label>
+<input type="checkbox" id="menu-toggle">
+
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+
+<div class="content">
+<h1>Indian Premier League</h1>
+<p>The official IPL website with live scores, match updates, team rankings, all the latest news, and videos . Follow your favorite teams and players!</p>
+</div>
+<br><br>
+
+
+
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+
+body{
+background:#f5f5f5;
+padding:40px;
+}
+
+
+/* Container */
+.card-container{
+display:grid;
+gap:20px;
+}
+
+
+/* Card */
+.card{
+background:#fff;
+padding:20px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.card h3{
+margin-bottom:10px;
+}
+
+
+/* Desktop (>=1024px) */
+@media (min-width:1024px){
+.card-container{
+grid-template-columns: repeat(3, 1fr);
+}
+}
+
+
+/* Tablet (<=1024px) */
+@media (max-width:1023px) and (min-width:601px){
+.card-container{
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+
+/* Mobile (<=600px) */
+@media (max-width:600px){
+.card-container{
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+<body>
+
+    <h2>Task 2 - Responsive Card Layout</h2><br>
+
+<div class="card-container">
+<div class="card">
+<h3>Card 1</h3>
+<p>Content of Card 1</p>
+</div>
+
+
+<div class="card">
+<h3>Card 2</h3>
+<p>Content of Card 2</p>
+</div>
+
+
+<div class="card">
+<h3>Card 3</h3>
+<p>Content of Card 3</p>
+</div>
+</div>
+<br><br>
+
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      padding:30px;
+    }
+
+    /* Gallery Container */
+    .gallery{
+      display:grid;
+      gap:20px;
+    }
+
+    /* Product Card */
+    .product{
+      background:#fff;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      text-align:center;
+      transition:transform 0.3s;
+    }
+
+    .product:hover{
+      transform:translateY(-5px);
+    }
+
+    .product img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .product h3{
+      padding:15px;
+      font-size:16px;
+    }
+
+    /* Mobile (1 column) */
+    @media (max-width:600px){
+      .gallery{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* Tablet (2 columns) */
+    @media (min-width:601px) and (max-width:1023px){
+      .gallery{
+        grid-template-columns:repeat(2, 1fr);
+      }
+    }
+
+    /* Desktop (4 columns) */
+    @media (min-width:1024px){
+      .gallery{
+        grid-template-columns:repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+    <br><h2>Task 3 - Responsive Grid-Based Product Gallery</h2><br>
+  <div class="gallery">
+    <div class="product">
+      <img src="download.jpg" alt="Product 1">
+      <h3>Product 1</h3>
+      <h5>Price Rs.10.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="hd-rose-wallpaper08.jpg" alt="Product 2">
+      <h3>Product 2</h3>
+      <h5>Price Rs.15.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="Nature Desktop Wallpaper.jpg" alt="Product 3">
+      <h3>Product 3</h3>
+      <h5>Price Rs.20.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="fl3.jpg" alt="Product 4">
+      <h3>Product 4</h3>
+      <h5>Price Rs.25.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="fish.png" alt="Product 5">
+      <h3>Product 5</h3>
+      <h5>Price Rs.30.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="two-vivid-love-birds-cuddle-cherry-branch-embracing-beauty-spring-blooms-against-soft-background-348890985.webp" alt="Product 6">
+      <h3>Product 6</h3>
+      <h5>Price Rs.35.00</h5>
+    </div>
+
+    <div class="product">
+      <img src="but.jpg" alt="Product 7">
+      <h3>Product 7</h3>
+      <h5>Price Rs.40.00</h5>
+      </div>
+
+
+      <div class="product">
+      <img src="p1.webp" alt="Product 8">
+      <h3>Product 8</h3>
+      <h5>Price Rs.45.00</h5>
+    </div>
+
+    </div>
+
+  </div><br><br>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+
+/* Hero Section */
+.hero{
+background:linear-gradient(135deg, #dfe70b, #c8ec0f);
+color:#730606;
+padding:80px 20px;
+text-align:center;
+}
+
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.hero button{
+padding:14px 30px;
+font-size:16px;
+border:none;
+border-radius:6px;
+background:#3eec20;
+color:#dd1106;
+cursor:pointer;
+}
+
+
+/* Features Section */
+.features{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+display:grid;
+gap:25px;
+}
+
+
+.feature{
+background:#fff;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.feature h3{
+margin-bottom:10px;
+}
+
+
+/* Desktop (3 columns) */
+@media (min-width:1024px){
+.features{
+grid-template-columns:repeat(3, 1fr);
+}
+}
+
+
+/* Tablet (2 columns) */
+@media (min-width:601px) and (max-width:1023px){
+.features{
+grid-template-columns:repeat(2, 1fr);
+}
+
+
+.hero h1{
+font-size:34px;
+}
+}
+
+
+/* Mobile (1 column) */
+@media (max-width:600px){
+.features{
+grid-template-columns:1fr;
+}
+
+.hero{
+padding:60px 15px;
+}
+
+
+.hero h1{
+font-size:28px;
+}
+
+
+.hero p{
+font-size:16px;
+}
+
+
+.hero button{
+font-size:14px;
+padding:12px 22px;
+}
+}
+
+
+/* Call to Action */
+.cta{
+background:#37e646;
+color:#fff;
+text-align:center;
+padding:60px 20px;
+}
+
+
+.cta h2{
+margin-bottom:20px;
+}
+
+
+.cta button{
+padding:14px 30px;
+font-size:16px;
+background:#ee2da7;
+color:#fff;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+@media (max-width:600px){
+.cta h2{
+font-size:22px;
+}
+
+
+.cta button{
+font-size:14px;
+padding:12px 22px;
+}
+}
+</style>
+</head>
+<body>
+
+<br><h2>Task 4 - Responsive Landing Page </h2><br>
+<!-- Hero -->
+<section class="hero">
+<h1>Indian Premier League</h1>
+<p>The Indian Premier League, popularly knows as IPL, is a men's T20 cricket league, organized by the Board of Control for Cricket in India, the national governing body of cricket in India.</p>
+<button>Get Started</button>
+</section>
+
+
+<!-- Features -->
+<section class="features">
+<div class="feature">
+<h3>Batting</h3>
+<p>Optimized for speed and performance.</p>
+</div>
+<div class="feature">
+<h3>Bowling</h3>
+<p>Explosive, Dominant, Aggressive.</p>
+</div>
+<div class="feature">
+<h3>All In All</h3>
+<p>Blistering, Ferocious, Thundering.</p>
+</div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+<h2>Ready to Start</h2>
+<button>Join Now</button>
+</section>
+<br>
+
+
+<style>
+
+body {
+  font-family: Arial;
+  background: #f2f2f2;
+}
+
+.pricing {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  flex: 1;
+  border-radius: 8px;
+}
+
+.card h2 {
+  color: #ff3b30;
+}
+
+button {
+  padding: 10px 40px;
+  border: none;
+  background: #ff3b30;
+  color: white;
+  cursor: pointer;
+}
+
+/* Popular Plan */
+.popular {
+  border: 2px solid #0b16de;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .pricing {
+    flex-wrap: wrap;
+  }
+  .card {
+    width: 48%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+  }
+}
+</style>
+
+
+<body>
+
+    <br><h2>Task 5 - Responsive Pricing Table</h2><br>
+<div class="pricing">
+  <div class="card">
+    <h3>Basic</h3>
+    <h2>₹499</h2><br>
+    <p>5 Projects</p><br>
+    <p>Email Support</p><br>
+    <button>Select</button>
+  </div>
+
+  <div class="card popular">   
+    <h3>Standard</h3>
+    <h2>₹999</h2><br>
+    <p>20 Projects</p><br>
+    <p>Priority Support</p><br>
+    <button>Select</button>
+  </div>
+
+  <div class="card">
+    <h3>Premium</h3>
+    <h2>₹1499</h2><br>
+    <p>Unlimited Projects</p><br>
+    <p>24/7 Support</p><br>
+    <button>Select</button>
+  </div>
+</div><br>
+
+<style>
+
+    body {
+  font-family: Arial;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.slider {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.testimonial {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 33%;
+  scroll-snap-align: start;
+}
+
+.testimonial p {
+  font-size: 14px;
+}
+
+.testimonial h4 {
+  margin-top: 10px;
+  color: #ff3b30;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .testimonial {
+    min-width: 50%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .testimonial {
+    min-width: 100%;
+  }
+}
+
+</style>
+
+<body>
+
+    <h2>Task 6 - Responsive Testimonial Slider</h2><br>
+<h2 class="title">What Our Customers Say</h2>
+
+<div class="slider">
+  <div class="testimonial">
+    <p>"Great service and support!"</p>
+    <h4>- Ayisha</h4>
+  </div>
+
+  <div class="testimonial">
+    <p>"Very easy to use and fast."</p>
+    <h4>- Zara</h4>
+  </div>
+
+  <div class="testimonial">
+    <p>"Best experience so far."</p>
+    <h4>- Syed</h4>
+  </div>
+
+  <div class="testimonial">
+    <p>"Highly recommended."</p>
+    <h4>- Ansari</h4>
+  </div>
+</div><br>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  background: #d30b80;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer ul li a:hover {
+  color: #fff;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #4de10d;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff3b30;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .social-icons a {
+    font-size: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+ <br> <h2>Task 7 - Responsive Footer Layout </h2><br>
+<footer class="footer">
+  <div class="footer-container">
+
+
+    <div>
+      <h3>About Us</h3>
+      <p>
+        We build responsive and modern web designs that work on all devices.
+      </p>
+    </div>
+
+   
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+ 
+    <div>
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+  
+    <div>
+      <h3>Contact</h3>
+      <p>Email: info@example.com</p>
+      <p>Phone: +91 98765 43210</p><br>
+
+      <div class="social-icons">
+        <img src="f.avif" width="40">
+          <img src="insta.avif" width="40">
+            <img src="tw.jpg" width="40">
+    
+      </div>
+    </div>
+
+  </div>
+</footer>
+<br><br>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Grid Layout */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Team Card */
+.team-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.team-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Content */
+.team-info {
+    padding: 15px;
+}
+
+.team-info h3 {
+    margin: 10px 0 5px;
+}
+
+.team-info p {
+    color: gray;
+    font-size: 14px;
+}
+
+/* Hover Overlay */
+.team-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.team-card:hover .team-overlay {
+    opacity: 1;
+}
+
+.team-overlay a {
+    color: #fff;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+ <h2>Task 8 - Responsive Team Member Grid </h2>
+ 
+<h2 style="text-align:center;">Our Team</h2>
+
+<div class="team-container">
+
+    <div class="team-card">
+        <img src="b2.jpg" alt="">
+        <div class="team-info">
+            <h3>Syed Mubarak</h3>
+            <p>Web Developer</p>
+        </div>
+        <div class="team-overlay">
+            <p>Frontend Specialist</p>
+            <div>
+                
+            <img src="tw.jpg" width="40">
+    
+            </div>
+        </div>
+    </div>
+
+    <div class="team-card">
+        <img src="g3.jpg" alt="">
+        <div class="team-info">
+            <h3>Zara Sharmi</h3>
+            <p>Designer</p>
+        </div>
+        <div class="team-overlay">
+            <p>UI/UX Expert</p>
+            <div>
+                
+          <img src="insta.avif" width="40">
+         
+            </div>
+        </div>
+    </div>
+
+    <div class="team-card">
+        <img src="b3.jpg" alt="">
+        <div class="team-info">
+            <h3>Tameemul Ansari</h3>
+            <p>Backend Dev</p>
+        </div>
+        <div class="team-overlay">
+            <p>API & Database</p>
+            <div>
+                <img src="f.avif" width="40">
+         
+    
+            </div>
+        </div>
+    </div>
+
+    <div class="team-card">
+        <img src="g1.jpg" alt="">
+        <div class="team-info">
+            <h3>Ayisha</h3>
+            <p>Project Manager</p>
+        </div>
+        <div class="team-overlay">
+            <p>Team Leader</p>
+            <div>
+               
+             
+          <img src="insta.avif" width="40">
+           
+    
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+
+
